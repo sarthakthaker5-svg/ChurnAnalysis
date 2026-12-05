@@ -328,7 +328,7 @@ These calculations support dynamic KPI cards, charts, and customer segmentation.
 
 ### Output 1
 
-![Output 1](Abc.PNG)
+![Output 1](Abc.png)
 ---
 
 📊 Key Business Insights
