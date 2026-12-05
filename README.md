@@ -324,6 +324,11 @@ Important DAX measures include:
 
 These calculations support dynamic KPI cards, charts, and customer segmentation.
 
+# Output Screenshots
+
+### Output 1
+
+![Output 1](Abc.PNG)
 ---
 
 📊 Key Business Insights
